@@ -1,0 +1,12 @@
+.nav{
+    background-color:tomato;
+    color:darkblue;
+    text-align:center;
+}
+.nav2{
+    color:forestgreen;
+}
+.nav:hover{
+  color:yellow;
+    background-color:orange;
+}

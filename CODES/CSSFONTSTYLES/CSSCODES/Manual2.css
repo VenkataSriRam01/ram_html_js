@@ -1,0 +1,27 @@
+h1,p{
+    border:2px solid grey;
+    text-align:center;
+    padding-left:2px;
+    padding-right:2px;
+    margin-left:80px;
+    margin-right:80px;
+}
+h2{
+    color:red;
+    text-align:center;
+    padding-top:60px;
+    padding-bottom:20px;
+    margin-left:60px;
+    margin-right:60px;
+    text-transform:capitalize;
+}
+h3{
+    color:red;
+    text-align:center;
+    padding-top:02px;
+    padding-bottom:10px;
+    padding-left:20px;
+    padding-right:10px;
+    margin-left:30px;
+    margin-right:40px;
+}

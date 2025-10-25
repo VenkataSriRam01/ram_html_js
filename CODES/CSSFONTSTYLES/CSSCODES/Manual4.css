@@ -1,0 +1,33 @@
+h2{
+    color:red;
+    text-align:left;
+    padding-left:2px;
+    padding-right:3px;
+    padding-top:20px;
+    padding-bottom:3px;
+    margin-left:5px;
+    margin-right:5px;
+}
+h1{
+    color:blue;
+    text-align:left;
+    padding-left:80px;
+    padding-right:3px;
+    padding-top:6px;
+    padding-bottom:3px;
+    line-height:05px;
+    margin-left:5px;
+    margin-right:5px;
+}
+p{
+    color:greenyellow;
+    text-align:left;
+    padding-left:3px;
+    padding-right:3px;
+    padding-top:6px;
+    padding-bottom:3px;
+    margin-left:5px;
+    margin-right:5px;
+    font-style:italic;
+    line-height:20px;
+}

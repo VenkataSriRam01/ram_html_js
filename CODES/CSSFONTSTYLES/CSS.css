@@ -1,0 +1,12 @@
+h2{
+    color:red;
+    text-align:center;
+    background-color:goldenrod;
+}
+div,p{
+    color:olivedrab;
+    text-align:right
+}
+div,p,span{
+    color:darkblue;
+}

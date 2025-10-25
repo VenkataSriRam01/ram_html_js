@@ -1,0 +1,29 @@
+h6{
+    border:3px solid grey;
+    padding:10px 100px 10px 5px;
+}
+h3{
+    border:3px dashed red;
+    padding:10px 80px 10px 5px;
+    text-transform:capitalize;
+}
+h4{
+    border:3px dotted green;
+    padding:10px 80px 10px 5px;
+}
+h5{
+    border:3px double purple;
+    padding:10px 90px 10px 4px;
+}
+h2{
+    border:3px solid yellow;
+    border-bottom-right-radius:6px;
+    padding:10px 40px 10px 6px;
+    box-shadow:20px 20px 20px black;
+}
+table{
+    border-top-left-radius:10px;
+    border-top-right-radius:10px;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius:10px;
+}

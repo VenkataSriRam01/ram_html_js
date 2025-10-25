@@ -1,0 +1,20 @@
+h1{
+    color:red;
+    text-align:center;
+    background-color:blue;
+    font-size:30px;
+    font-weight:lighter;
+}
+h2{
+        font-family:Arial, Helvetica, sans-serif;
+        font-style:italic;
+        line-height:20px;
+        letter-spacing:20px;
+        word-spacing:30px;
+        text-transform:uppercase;
+        text-indent:20px;
+}
+p{
+    text-decoration:underline dotted;
+    text-shadow:2px 2px greenyellow;
+}
